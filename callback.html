@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Short Studio Login</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;color:#111;background:#fff}</style>
+</head>
+<body>
+<h1>TikTok login finished</h1>
+<p id="msg">Copy this page's full address from the address bar and paste it into the <code>tt auth</code> prompt.</p>
+<script>
+  // Nothing is sent anywhere: the one-time code stays in this browser's address bar.
+  if (new URLSearchParams(location.search).get('error')) {
+    document.getElementById('msg').textContent = 'TikTok returned an error: ' + location.search;
+  }
+</script>
+</body>
+</html>
